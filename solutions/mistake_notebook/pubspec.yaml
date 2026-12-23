@@ -38,6 +38,8 @@ dependencies:
   http: ^1.7.0
   dartchess: ^0.15.1
   chessground: ^11.1.2
+  hive_ce: ^2.26.2
+  hive_ce_flutter: ^2.6.2
 
 dev_dependencies:
   flutter_test:
@@ -49,6 +51,8 @@ dev_dependencies:
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
   flutter_lints: ^6.0.0
+  hive_ce_generator: ^1.13.0
+  build_runner: ^2.17.2
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
