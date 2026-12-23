@@ -25,6 +25,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.4.1"
+  chessground:
+    dependency: "direct main"
+    description:
+      name: chessground
+      sha256: "316a37b7a193bc0976c3eded023727dd939010b25fef77bae9c1d91d08119838"
+      url: "https://pub.dev"
+    source: hosted
+    version: "11.1.2"
   clock:
     dependency: transitive
     description:
